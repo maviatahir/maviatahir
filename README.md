@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Mavia Tahir
 
-<!--
-**maviatahir/maviatahir** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a MERN Stack Developer interested in building web applications and exploring backend technologies.
 
-Here are some ideas to get you started:
+- 💻 Working with the MERN Stack.
+- 🐍 Currently learning Python & Django.
+- 🗄️ Interested in databases and backend development.
+- 🚀 Focused on improving my problem-solving skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tech Stack
+
+**Frontend:** HTML, CSS, JavaScript, React.js
+
+**Backend:** Node.js, Express.js, Python, Django
+
+**Database:** MongoDB, SQL
+
+**Tools:** Git, GitHub
+
+### Connect With Me
+
+- LinkedIn: [Mavi Tahir](https://www.linkedin.com/in/mavia-tahir/)
